@@ -1,7 +1,7 @@
 ![Sawmill Logo](sawmill-logo.png)
 
 [![Build Status](https://github.com/logzio/sawmill/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/logzio/sawmill/actions/workflows/build.yml)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/io.logz.sawmill/sawmill/badge.svg)](http://mvnrepository.com/artifact/io.logz.sawmill/sawmill)
+[![Maven Central](https://img.shields.io/maven-central/v/io.logz.sawmill/sawmill)](http://mvnrepository.com/artifact/io.logz.sawmill/sawmill)
 
 *Update: June 25, 2020*
 The 2.0 release of Sawmill introduces a breaking change to the *GeoIpProcessor* to comply with the updated license of the MaxMind Lite database.
